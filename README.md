@@ -18,7 +18,7 @@ Aplikasi web direktori, ulasan, wishlist, dan reservasi tempat camping berbasis 
 CampDirectory/
 ├── Campdirectorys-app/    # Frontend React + TypeScript + Vite
 │   └── README.md          # Panduan setup & struktur frontend
-├── backend/               # Backend Laravel REST API
+├── Campdirectory-api/     # Backend Laravel REST API
 │   └── README.md          # Panduan setup, endpoint & validasi backend
 └── README.md              # Dokumentasi utama proyek
 ```
