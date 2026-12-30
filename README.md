@@ -27,7 +27,7 @@ CampDirectory/
 
 ### 1. Jalankan Backend (Laravel)
 ```bash
-cd backend
+cd Campdirectory-api
 composer install
 cp .env.example .env
 php artisan key:generate
@@ -48,4 +48,4 @@ Pastikan `baseURL` di `Campdirectorys-app/src/service/api.ts` mengarah ke `http:
 
 ## Dokumentasi Lengkap
 * [Frontend README](./Campdirectorys-app/README.md)
-* [Backend README](./backend/README.md)
+* [Backend README](./Campdirectory-api/README.md)
